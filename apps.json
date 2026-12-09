@@ -1,0 +1,37 @@
+{
+  "name": "Light Wallet",
+  "subtitle": "Fast, modern self-custody wallet",
+  "description": "Builds of Light Wallet for iOS, published automatically from CI.",
+  "iconURL": "https://raw.githubusercontent.com/rotkohl69/lightwallet-altstore/altstore/icon.png",
+  "tintColor": "#FF6A3D",
+  "news": [],
+  "apps": [
+    {
+      "bundleIdentifier": "app.lightwallet.testnet",
+      "versions": [
+        {
+          "version": "0.6.3",
+          "buildVersion": "9",
+          "date": "2026-12-09T10:22:26Z",
+          "downloadURL": "https://github.com/rotkohl69/lightwallet-altstore/releases/download/ios-v0.6.3-9/LightWallet-0.6.3-9-testnet.ipa",
+          "size": 9346847,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Testnet build from the latest main branch."
+        }
+      ],
+      "name": "Light Wallet",
+      "developerName": "Light Wallet",
+      "subtitle": "Self-custody Bitcoin and Ethereum wallet (testnet)",
+      "localizedDescription": "A fast self-custody crypto wallet with a modern design. This build runs on testnet: do not send real funds to it.",
+      "iconURL": "https://raw.githubusercontent.com/rotkohl69/lightwallet-altstore/altstore/icon.png",
+      "tintColor": "#FF6A3D",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Light Wallet uses Face ID to open your wallet and confirm sends."
+        }
+      }
+    }
+  ]
+}
