@@ -10,6 +10,15 @@
       "bundleIdentifier": "app.lightwallet.testnet",
       "versions": [
         {
+          "version": "0.8",
+          "buildVersion": "11",
+          "date": "2026-12-16T17:54:47Z",
+          "downloadURL": "https://github.com/rotkohl69/lightwallet-altstore/releases/download/ios-v0.8-11/LightWallet-0.8-11-testnet.ipa",
+          "size": 15393115,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Testnet build from the latest main branch."
+        },
+        {
           "version": "0.7",
           "buildVersion": "10",
           "date": "2026-12-13T14:46:10Z",
