@@ -10,6 +10,15 @@
       "bundleIdentifier": "app.lightwallet.testnet",
       "versions": [
         {
+          "version": "0.17.0",
+          "buildVersion": "31",
+          "date": "2026-12-21T20:19:02Z",
+          "downloadURL": "https://github.com/rotkohl69/lightwallet-altstore/releases/download/ios-v0.17.0-31/LightWallet-0.17.0-31-testnet.ipa",
+          "size": 29112228,
+          "minOSVersion": "17.0",
+          "localizedDescription": "The same app as Android and Windows: Android's look on iPhone, the desktop layout on iPad."
+        },
+        {
           "version": "0.10.1",
           "buildVersion": "15",
           "date": "2026-12-21T11:01:33Z",
@@ -66,8 +75,8 @@
       ],
       "name": "Light Wallet",
       "developerName": "Light Wallet",
-      "subtitle": "Self-custody Bitcoin and Ethereum wallet (testnet)",
-      "localizedDescription": "A fast self-custody crypto wallet with a modern design. This build runs on testnet: do not send real funds to it.",
+      "subtitle": "Self-custody wallet for Bitcoin, Ethereum, Solana and more",
+      "localizedDescription": "A fast self-custody crypto wallet with a modern design. It has not been audited yet: keep amounts small, or use a testnet wallet.",
       "iconURL": "https://raw.githubusercontent.com/rotkohl69/lightwallet-altstore/altstore/icon.png",
       "tintColor": "#FF6A3D",
       "category": "utilities",
