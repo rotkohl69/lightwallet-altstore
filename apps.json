@@ -10,6 +10,15 @@
       "bundleIdentifier": "app.lightwallet.testnet",
       "versions": [
         {
+          "version": "0.19.0",
+          "buildVersion": "33",
+          "date": "2026-12-22T15:49:00Z",
+          "downloadURL": "https://github.com/rotkohl69/lightwallet-altstore/releases/download/ios-v0.19.0-33/LightWallet-0.19.0-33-testnet.ipa",
+          "size": 29296380,
+          "minOSVersion": "17.0",
+          "localizedDescription": "The same app as Android and Windows: Android's look on iPhone, the desktop layout on iPad."
+        },
+        {
           "version": "0.17.0",
           "buildVersion": "31",
           "date": "2026-12-21T20:19:02Z",
